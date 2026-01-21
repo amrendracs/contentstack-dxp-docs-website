@@ -1,0 +1,40 @@
+{
+  "section_badge": "Customer Stories",
+  "headline": {
+    "line1": "Trusted by",
+    "line2": "Industry Leaders"
+  },
+  "subtitle": "See how leading brands are transforming their digital experiences with Contentstack.",
+  "stats": [
+    { "value": "500+", "label": "Enterprise Customers" },
+    { "value": "40%", "label": "Faster Time to Market" },
+    { "value": "99.99%", "label": "Uptime Guarantee" },
+    { "value": "4.8/5", "label": "G2 Rating" }
+  ],
+  "testimonials": [
+    {
+      "quote": "Contentstack transformed how we deliver digital experiences. Our time-to-market improved by 60% and our developers love the API-first approach.",
+      "author": "Sarah Chen",
+      "role": "VP of Engineering",
+      "company": "Fortune 500 Retail",
+      "avatar": "SC",
+      "rating": 5
+    },
+    {
+      "quote": "The composable architecture lets us pick best-of-breed tools while keeping content centralized. It's the flexibility enterprise teams need.",
+      "author": "Marcus Rodriguez",
+      "role": "Chief Digital Officer",
+      "company": "Global Media Group",
+      "avatar": "MR",
+      "rating": 5
+    },
+    {
+      "quote": "We went from 3 weeks to deploy content changes to 3 minutes. Contentstack's headless CMS is the backbone of our digital transformation.",
+      "author": "Emily Watson",
+      "role": "Director of Content",
+      "company": "Leading Financial Services",
+      "avatar": "EW",
+      "rating": 5
+    }
+  ]
+}

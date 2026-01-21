@@ -1,0 +1,74 @@
+{
+  "section_badge": "Simple Pricing",
+  "headline": {
+    "line1": "Plans that Scale",
+    "line2": "With You"
+  },
+  "subtitle": "Start free, then scale as you grow. No hidden fees, predictable pricing.",
+  "billing_toggle": {
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "annual_discount": "Save 20%"
+  },
+  "plans": [
+    {
+      "name": "Developer",
+      "description": "Perfect for personal projects and exploring the platform.",
+      "price_monthly": "Free",
+      "price_annual": "Free",
+      "period": "forever",
+      "features": [
+        "1 Stack",
+        "5 Content types",
+        "1,000 Entries",
+        "2 Environments",
+        "Community support",
+        "REST & GraphQL APIs"
+      ],
+      "cta": "Start Free",
+      "highlighted": false,
+      "icon": "Zap"
+    },
+    {
+      "name": "Growth",
+      "description": "For growing teams building production applications.",
+      "price_monthly": "$299",
+      "price_annual": "$239",
+      "period": "/month",
+      "features": [
+        "Unlimited Stacks",
+        "Unlimited Content types",
+        "50,000 Entries",
+        "5 Environments",
+        "Email support",
+        "Launch hosting included",
+        "Personalization add-on",
+        "Custom roles"
+      ],
+      "cta": "Start Free Trial",
+      "highlighted": true,
+      "icon": "Sparkles"
+    },
+    {
+      "name": "Enterprise",
+      "description": "For organizations requiring advanced security and scale.",
+      "price_monthly": "Custom",
+      "price_annual": "Custom",
+      "period": "pricing",
+      "features": [
+        "Everything in Growth",
+        "Unlimited Entries",
+        "Unlimited Environments",
+        "SSO & SCIM",
+        "Dedicated support",
+        "Custom SLA",
+        "Advanced analytics",
+        "Audit logs"
+      ],
+      "cta": "Contact Sales",
+      "highlighted": false,
+      "icon": "Building2"
+    }
+  ],
+  "footer_note": "All plans include REST & GraphQL APIs, global CDN, and 24/7 monitoring."
+}

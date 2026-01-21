@@ -1,0 +1,90 @@
+{
+  "section_badge": "Platform Capabilities",
+  "headline": {
+    "line1": "Everything You Need to",
+    "line2": "Build Exceptional DX"
+  },
+  "subtitle": "A complete digital experience platform with modular, best-of-breed components that work seamlessly together.",
+  "features": [
+    {
+      "icon": "Layers",
+      "title": "Headless CMS",
+      "description": "Enterprise-grade content management with powerful APIs, webhooks, and flexible content modeling.",
+      "color": "from-cs-purple-500 to-cs-purple-700",
+      "icon_bg": "bg-cs-purple-500/10",
+      "icon_color": "text-cs-purple-400"
+    },
+    {
+      "icon": "Sparkles",
+      "title": "AI-Powered Personalization",
+      "description": "Deliver hyper-personalized experiences with machine learning and real-time audience insights.",
+      "color": "from-cs-coral-500 to-cs-coral-700",
+      "icon_bg": "bg-cs-coral-500/10",
+      "icon_color": "text-cs-coral-400"
+    },
+    {
+      "icon": "Zap",
+      "title": "Launch & Deploy",
+      "description": "Edge-optimized hosting with instant deployments, automatic scaling, and global CDN.",
+      "color": "from-cs-teal-500 to-cs-teal-700",
+      "icon_bg": "bg-cs-teal-500/10",
+      "icon_color": "text-cs-teal-400"
+    },
+    {
+      "icon": "RefreshCw",
+      "title": "Automate Workflows",
+      "description": "Streamline content operations with automated workflows, approvals, and publishing schedules.",
+      "color": "from-amber-500 to-amber-700",
+      "icon_bg": "bg-amber-500/10",
+      "icon_color": "text-amber-400"
+    },
+    {
+      "icon": "BarChart3",
+      "title": "Real-time Analytics",
+      "description": "Track content performance, user engagement, and conversion metrics with actionable insights.",
+      "color": "from-rose-500 to-rose-700",
+      "icon_bg": "bg-rose-500/10",
+      "icon_color": "text-rose-400"
+    },
+    {
+      "icon": "Globe",
+      "title": "Omnichannel Delivery",
+      "description": "Publish content across web, mobile, IoT, and emerging platforms from a single source.",
+      "color": "from-emerald-500 to-emerald-700",
+      "icon_bg": "bg-emerald-500/10",
+      "icon_color": "text-emerald-400"
+    }
+  ],
+  "additional_features": [
+    {
+      "icon": "Lock",
+      "label": "Enterprise Security",
+      "description": "SOC 2 Type II, GDPR, HIPAA compliant"
+    },
+    {
+      "icon": "Cpu",
+      "label": "AI Agents",
+      "description": "Automate content creation & optimization"
+    },
+    {
+      "icon": "Users",
+      "label": "Collaboration",
+      "description": "Real-time multi-user editing"
+    },
+    {
+      "icon": "Code2",
+      "label": "Developer First",
+      "description": "GraphQL, REST APIs, SDKs"
+    },
+    {
+      "icon": "Palette",
+      "label": "Brand Kit",
+      "description": "Maintain brand consistency"
+    },
+    {
+      "icon": "CloudCog",
+      "label": "Cloud Native",
+      "description": "Serverless, scalable architecture"
+    }
+  ]
+}

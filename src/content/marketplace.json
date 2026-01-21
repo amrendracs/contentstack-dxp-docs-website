@@ -1,0 +1,116 @@
+{
+  "section_badge": "Contentstack Marketplace",
+  "headline": {
+    "line1": "Extend with",
+    "line2": "350+ Apps"
+  },
+  "subtitle": "Connect your favorite tools and services. From e-commerce to analytics, find ready-to-use integrations built by Contentstack and our partners.",
+  "cta": {
+    "text": "Browse Marketplace",
+    "href": "https://www.contentstack.com/docs/developers/marketplace-platform-guides"
+  },
+  "categories": [
+    "All",
+    "E-commerce",
+    "Search",
+    "Analytics",
+    "Media",
+    "Design",
+    "Database",
+    "Hosting"
+  ],
+  "apps": [
+    {
+      "name": "Shopify Commerce",
+      "category": "E-commerce",
+      "description": "Sync products, collections, and orders with your Shopify store.",
+      "icon": "ShoppingCart",
+      "rating": 4.9,
+      "installs": "12K+",
+      "verified": true,
+      "color": "from-green-500 to-emerald-600"
+    },
+    {
+      "name": "Algolia Search",
+      "category": "Search",
+      "description": "Lightning-fast search experiences with AI-powered relevance.",
+      "icon": "Search",
+      "rating": 4.8,
+      "installs": "8K+",
+      "verified": true,
+      "color": "from-blue-500 to-indigo-600"
+    },
+    {
+      "name": "Vercel Deploy",
+      "category": "Hosting",
+      "description": "Auto-deploy your frontend with preview environments.",
+      "icon": "FileCode",
+      "rating": 4.9,
+      "installs": "15K+",
+      "verified": true,
+      "color": "from-gray-600 to-gray-800"
+    },
+    {
+      "name": "Figma Assets",
+      "category": "Design",
+      "description": "Import and sync design assets directly from Figma.",
+      "icon": "Palette",
+      "rating": 4.7,
+      "installs": "6K+",
+      "verified": true,
+      "color": "from-purple-500 to-pink-600"
+    },
+    {
+      "name": "MongoDB Atlas",
+      "category": "Database",
+      "description": "Connect and sync data with MongoDB collections.",
+      "icon": "Database",
+      "rating": 4.6,
+      "installs": "4K+",
+      "verified": true,
+      "color": "from-green-600 to-green-800"
+    },
+    {
+      "name": "Intercom Chat",
+      "category": "Support",
+      "description": "Embed live chat and support widgets in your content.",
+      "icon": "MessageSquare",
+      "rating": 4.8,
+      "installs": "9K+",
+      "verified": true,
+      "color": "from-blue-400 to-blue-600"
+    },
+    {
+      "name": "Google Analytics",
+      "category": "Analytics",
+      "description": "Track content performance with GA4 integration.",
+      "icon": "BarChart",
+      "rating": 4.9,
+      "installs": "20K+",
+      "verified": true,
+      "color": "from-orange-500 to-red-500"
+    },
+    {
+      "name": "Mux Video",
+      "category": "Media",
+      "description": "Stream and manage video content with adaptive playback.",
+      "icon": "Video",
+      "rating": 4.7,
+      "installs": "5K+",
+      "verified": true,
+      "color": "from-pink-500 to-rose-600"
+    }
+  ],
+  "content_models": {
+    "title": "Content Models",
+    "subtitle": "Pre-built schemas for common use cases",
+    "description": "Jumpstart your project with ready-to-use content models for blogs, e-commerce, portfolios, and more. Import in seconds.",
+    "tags": ["Blog", "E-commerce", "Portfolio", "SaaS", "Documentation"]
+  },
+  "starters": {
+    "title": "Starter Templates",
+    "subtitle": "Full-stack project templates",
+    "description": "Clone complete projects with frontend frameworks like Next.js, Gatsby, and Nuxt. Pre-configured with best practices.",
+    "tags": ["Next.js", "Gatsby", "Nuxt", "Astro", "React Native"]
+  }
+}

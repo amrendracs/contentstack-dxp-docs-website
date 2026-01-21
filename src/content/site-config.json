@@ -1,0 +1,81 @@
+{
+  "site_name": "Contentstack DXP",
+  "logo_text": "Content",
+  "logo_highlight": "stack",
+  "navigation": [
+    {
+      "label": "Platform",
+      "href": "#platform",
+      "submenu": [
+        {
+          "label": "Headless CMS",
+          "href": "#cms",
+          "icon": "Layers",
+          "description": "Enterprise-grade content management"
+        },
+        {
+          "label": "Personalization",
+          "href": "#personalize",
+          "icon": "Sparkles",
+          "description": "AI-powered experiences"
+        },
+        {
+          "label": "Launch",
+          "href": "#launch",
+          "icon": "Zap",
+          "description": "Front-end hosting & deployment"
+        },
+        {
+          "label": "Automate",
+          "href": "#automate",
+          "icon": "Globe",
+          "description": "Workflow automation"
+        }
+      ]
+    },
+    {
+      "label": "Solutions",
+      "href": "#solutions",
+      "submenu": [
+        {
+          "label": "E-commerce",
+          "href": "#ecommerce",
+          "icon": "Globe",
+          "description": "Unified commerce experiences"
+        },
+        {
+          "label": "Enterprise",
+          "href": "#enterprise",
+          "icon": "Users",
+          "description": "Scale with confidence"
+        },
+        {
+          "label": "Financial Services",
+          "href": "#finance",
+          "icon": "Layers",
+          "description": "Secure & compliant"
+        }
+      ]
+    },
+    {
+      "label": "Marketplace",
+      "href": "#marketplace"
+    },
+    {
+      "label": "Developers",
+      "href": "#developers"
+    },
+    {
+      "label": "Resources",
+      "href": "#resources"
+    },
+    {
+      "label": "Pricing",
+      "href": "#pricing"
+    }
+  ],
+  "cta_buttons": {
+    "login_text": "Log In",
+    "primary_cta": "Start Free Trial"
+  }
+}

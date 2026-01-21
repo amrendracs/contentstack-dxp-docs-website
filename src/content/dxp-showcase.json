@@ -1,0 +1,78 @@
+{
+  "section_badge": "Composable DXP",
+  "headline": {
+    "line1": "Build Your Perfect",
+    "line2": "Digital Stack"
+  },
+  "subtitle": "Pick the capabilities you need. Integrate with tools you love. Scale without limits.",
+  "tabs": [
+    {
+      "id": "content",
+      "label": "Content Management",
+      "icon": "Layout",
+      "title": "Powerful Headless CMS",
+      "description": "Create, model, and manage content with an intuitive interface designed for both developers and content teams.",
+      "features": [
+        "Flexible content modeling with custom fields",
+        "Multi-language & multi-site support",
+        "Real-time collaboration & versioning",
+        "Granular role-based permissions",
+        "Scheduled publishing & workflows"
+      ],
+      "code_example": "// Fetch entries with GraphQL\nconst query = `\n  query GetArticles {\n    all_article(limit: 10) {\n      items {\n        title\n        slug\n        featured_image {\n          url\n        }\n        body\n        author {\n          ... on Author {\n            name\n          }\n        }\n      }\n    }\n  }\n`;\n\nconst { data } = await client.query({ query });",
+      "code_language": "ts",
+      "color": "cs-purple"
+    },
+    {
+      "id": "personalize",
+      "label": "Personalization",
+      "icon": "Paintbrush",
+      "title": "AI-Powered Personalization",
+      "description": "Deliver the right content to the right audience at the right time with intelligent personalization.",
+      "features": [
+        "Audience segmentation & targeting",
+        "A/B testing with statistical significance",
+        "Behavioral tracking & analytics",
+        "AI-driven content recommendations",
+        "Real-time experience optimization"
+      ],
+      "code_example": "// Personalize content based on user attributes\nimport { Personalize } from '@contentstack/personalize';\n\nconst experience = await Personalize.get({\n  contentType: 'hero_banner',\n  audience: {\n    location: user.country,\n    interests: user.preferences,\n    behavior: user.recentActivity\n  }\n});\n\n// Returns personalized variant\nconsole.log(experience.variant);",
+      "code_language": "ts",
+      "color": "cs-coral"
+    },
+    {
+      "id": "develop",
+      "label": "Developer Tools",
+      "icon": "Code2",
+      "title": "Developer-First Platform",
+      "description": "Build with modern tools, comprehensive APIs, and SDKs for every major framework and language.",
+      "features": [
+        "REST & GraphQL APIs",
+        "SDKs for JavaScript, Python, Ruby, .NET",
+        "CLI for automation & scripting",
+        "Webhooks for real-time integrations",
+        "TypeScript support with generated types"
+      ],
+      "code_example": "// Initialize Contentstack SDK\nimport Contentstack from 'contentstack';\n\nconst stack = Contentstack.Stack({\n  api_key: 'YOUR_API_KEY',\n  delivery_token: 'YOUR_DELIVERY_TOKEN',\n  environment: 'production',\n  region: Contentstack.Region.US\n});\n\n// Query with advanced filters\nconst entries = await stack\n  .contentType('product')\n  .entry()\n  .where('price', QueryOperation.LESS_THAN, 100)\n  .includeReference('category')\n  .find();",
+      "code_language": "ts",
+      "color": "cs-teal"
+    },
+    {
+      "id": "launch",
+      "label": "Launch",
+      "icon": "Rocket",
+      "title": "Edge-Optimized Hosting",
+      "description": "Deploy your frontend to the edge with automatic builds, instant rollbacks, and global CDN.",
+      "features": [
+        "One-click deployments from Git",
+        "Preview environments for every branch",
+        "Automatic SSL certificates",
+        "Built-in performance monitoring",
+        "Serverless functions support"
+      ],
+      "code_example": "# contentstack.yaml\nname: my-website\nframework: nextjs\nbuildCommand: npm run build\noutputDirectory: .next\n\nenvironments:\n  production:\n    branch: main\n    domain: www.example.com\n  staging:\n    branch: develop\n    domain: staging.example.com\n\n# Deploy triggers automatically on push",
+      "code_language": "yaml",
+      "color": "amber"
+    }
+  ]
+}

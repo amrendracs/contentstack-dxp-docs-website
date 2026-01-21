@@ -1,0 +1,24 @@
+{
+  "badge": {
+    "icon": "Sparkles",
+    "text": "Start building in minutes, not months"
+  },
+  "headline": {
+    "line1": "Ready to Transform",
+    "line2": "Your Digital Experience?"
+  },
+  "subtitle": "Join 500+ enterprise brands building exceptional digital experiences with Contentstack's composable DXP platform.",
+  "primary_cta": {
+    "text": "Start Free Trial",
+    "href": "#trial"
+  },
+  "secondary_cta": {
+    "text": "Request Demo",
+    "href": "#demo"
+  },
+  "benefits": [
+    { "icon": "Clock", "text": "14-day free trial" },
+    { "icon": "Zap", "text": "No credit card required" },
+    { "icon": "Sparkles", "text": "Full platform access" }
+  ]
+}

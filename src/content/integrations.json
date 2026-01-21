@@ -1,0 +1,25 @@
+{
+  "header_text": "Integrates with your favorite tools",
+  "integrations": [
+    { "name": "React", "logo": "⚛️" },
+    { "name": "Next.js", "logo": "▲" },
+    { "name": "Vue", "logo": "💚" },
+    { "name": "Nuxt", "logo": "🟢" },
+    { "name": "Angular", "logo": "🅰️" },
+    { "name": "Gatsby", "logo": "💜" },
+    { "name": "Shopify", "logo": "🛒" },
+    { "name": "Vercel", "logo": "▲" },
+    { "name": "Netlify", "logo": "🔷" },
+    { "name": "AWS", "logo": "☁️" },
+    { "name": "Algolia", "logo": "🔍" },
+    { "name": "Stripe", "logo": "💳" },
+    { "name": "Salesforce", "logo": "☁️" },
+    { "name": "HubSpot", "logo": "🧡" },
+    { "name": "Segment", "logo": "📊" },
+    { "name": "Twilio", "logo": "📱" }
+  ],
+  "footer_stat": {
+    "value": "350+",
+    "text": "ready-to-use integrations in the marketplace"
+  }
+}
